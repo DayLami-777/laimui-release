@@ -9,7 +9,7 @@
 
 | ファイル | 大きさ | SHA-256 |
 |---|---|---|
-| [LAIMUI_0.1.2_x64-setup.exe](https://github.com/DayLami-777/laimui-release/releases/download/v0.1.2/LAIMUI_0.1.2_x64-setup.exe) | 〇〇 MB | `〇〇〇〇` |
+| [LAIMUI_0.1.2_x64-setup.exe](https://github.com/DayLami-777/laimui-release/releases/download/v0.1.2/LAIMUI_0.1.2_x64-setup.exe) | 13.8 MB（14,420,720 バイト） | `4ADE5867D46732D3FB772F6A241D1EF8E3F5E585F8CFC97BF002E20D3DA7DF71` |
 
 ## 動く環境
 
